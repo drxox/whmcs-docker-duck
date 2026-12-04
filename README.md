@@ -35,7 +35,7 @@ This project uses Nginx instead of Apache as a web server, WHMCS was developed w
 # 🏗️ Installation
 <b>Clone repository</b>
 ```
-git clone https://github.com/EdyTheCow/docker-whmcs.git
+git clone https://github.com/drxox/whmcs-docker-duck.git
 ```
 
 <b>Set correct acme.json permissions</b><br />
